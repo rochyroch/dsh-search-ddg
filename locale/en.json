@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DuckDuckGo Web Search",
+    "description": "Keyless web search provider: registers a DuckDuckGo-backed search backend with the web seam and pins it for web_search."
+  }
+}

@@ -1,0 +1,13 @@
+# Keyless DuckDuckGo web search for DeepSeek Harness:
+# 1. insert the provider plugin row, registering it with ctx.web;
+# 2. override the `web` seam row (complete config replacement) to pin the new
+#    provider id, retaining the shipped http fetch provider.
+- insert:
+    - id: web-search-ddg
+      name: 'dsh-search-ddg'
+      config: {}
+- id: web
+  name: '@deepseek-ai/dsh-web'
+  config:
+    searchProvider: duckduckgo
+    fetchProvider: http
